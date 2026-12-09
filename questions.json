@@ -1,0 +1,230 @@
+
+{
+  "exam": {
+    "title": "Examen · Mantenimiento de vehículos",
+    "accessCode": "DAW2026"
+  },
+  "questions": [
+    {
+      "id": "p31",
+      "type": "test",
+      "statement": "¿Qué podría causar que el pedal del freno no retorne después de pisarlo?",
+      "image": "",
+      "options": [
+        "Contaminación de las zapatas con aceite.",
+        "Uso prolongado sin reemplazar el líquido de frenos",
+        "Una mala refrigeración del sistema.",
+        "Una avería en la bomba de frenos."
+      ],
+      "correct": 3
+    },
+    {
+      "id": "p4",
+      "type": "test",
+      "statement": "¿Cuál es la profundidad mínima legal del dibujo de los neumáticos?",
+      "image": "",
+      "options": [
+        "2,5 mm.",
+        "0,8 mm.",
+        "1,6 mm.",
+        "3,0 mm."
+      ],
+      "correct": 2
+    },
+    {
+      "id": "p5",
+      "type": "test",
+      "statement": "¿Qué es más habitual que provoque una llanta dañada por un bordillazo?",
+      "image": "",
+      "options": [
+        "Un desgaste irregular en los neumáticos.",
+        "Un aumento de la banda de rodadura.",
+        "Una pérdida de equilibrado en la rueda y vibraciones durante la conducción.",
+        "Un aumento de la presión del neumático."
+      ],
+      "correct": 2
+    },
+    {
+      "id": "p6",
+      "type": "test",
+      "statement": "¿Qué información se puede consultar en la ficha técnica del vehículo?",
+      "image": "",
+      "options": [
+        "Los datos de matrícula, número de bastidor y medidas de neumáticos.",
+        "El historial de propietarios del vehículo.",
+        "Todas son correctas.",
+        "Los plazos de garantía de las piezas mecánicas."
+      ],
+      "correct": 0
+    },
+    {
+      "id": "p7",
+      "type": "test",
+      "statement": "¿Dónde se suele encontrar la presión recomendada para los neumáticos de un vehículo?",
+      "image": "",
+      "options": [
+        "En la parte inferior del motor.",
+        "En el volante del vehículo.",
+        "En el marco interior de la puerta del conductor.",
+        "Detrás del asiento del conductor."
+      ],
+      "correct": 2
+    },
+    {
+      "id": "p8",
+      "type": "test",
+      "statement": "¿Qué puede provocar el desgaste de las pastillas de freno?",
+      "image": "",
+      "options": [
+        "Que el pedal del freno no retorne a su posición inicial.",
+        "Que la parte metálica de las pastillas roce contra el disco y lo dañe.",
+        "Que el líquido de frenos se degrade.",
+        "Que el tambor de freno se oxide."
+      ],
+      "correct": 1
+    },
+    {
+      "id": "p9",
+      "type": "test",
+      "statement": "¿Qué puede causar ruidos metálicos al circular en un vehículo con suspensión convencional?",
+      "image": "",
+      "options": [
+        "Un diferencial en mal estado.",
+        "Una fuga de aire en el sistema neumático.",
+        "Holguras en los brazos de suspensión.",
+        "Deterioro o rotura de los silentblocks que separan piezas metálicas."
+      ],
+      "correct": 3
+    },
+    {
+      "id": "p10",
+      "type": "test",
+      "statement": "¿Qué puede causar ruido en la bomba de dirección?",
+      "image": "",
+      "options": [
+        "Exceso de engrase en el sistema.",
+        "Holgura en las rótulas axiales.",
+        "Falta de combustible.",
+        "Falta de aceite en el sistema."
+      ],
+      "correct": 3
+    },
+    {
+      "id": "p11",
+      "type": "test",
+      "statement": "¿Cuál de las siguientes situaciones suele ser un indicio de amortiguadores desgastados?",
+      "image": "",
+      "options": [
+        "Crujidos en los cambios de marcha.",
+        "Ruido metálico al frenar.",
+        "Desgaste irregular de los neumáticos.",
+        "Sensación de suspensión blanda o golpes metálicos al pasar por baches."
+      ],
+      "correct": 3
+    },
+    {
+      "id": "p12",
+      "type": "test",
+      "statement": "¿Qué color debe tener el líquido de frenos en buen estado?",
+      "image": "",
+      "options": [
+        "Cuanto más oscuro mejor.",
+        "Ligeramente amarillento.",
+        "Verde intenso.",
+        "Negro."
+      ],
+      "correct": 1
+    },
+    {
+      "id": "p13",
+      "type": "test",
+      "statement": "¿Qué puede estar pasando en esta situación?",
+      "image": "",
+      "options": [
+        "Pérdida de líquido de frenos.",
+        "Pérdida de aceite del motor.",
+        "Fallos en el amortiguador.",
+        "Pérdida de refrigerante."
+      ],
+      "correct": 0
+    },
+    {
+      "id": "p14",
+      "type": "test",
+      "statement": "En la imagen se ve una fuga de aceite. ¿A qué le puede estar afectando?",
+      "image": "",
+      "options": [
+        "Sistema de frenado.",
+        "Sistema de transmisión.",
+        "Sistema de dirección.",
+        "Sistema de suspensión."
+      ],
+      "correct": 1
+    },
+    {
+      "id": "p15",
+      "type": "test",
+      "statement": "¿Qué aparece en la imagen?",
+      "image": "",
+      "options": [
+        "Junta homocinética.",
+        "Diferencial.",
+        "Disco de freno.",
+        "Caja de dirección."
+      ],
+      "correct": 0
+    },
+    {
+      "id": "p16",
+      "type": "test",
+      "statement": "¿Qué aparece en la imagen?",
+      "image": "",
+      "options": [
+        "Depósito limpiaparabrisas.",
+        "Depósito refrigerante.",
+        "Depósito de dirección asistida.",
+        "Depósito de líquido de frenos."
+      ],
+      "correct": 1
+    },
+    {
+      "id": "p17",
+      "type": "test",
+      "statement": "¿Cómo se debe pisar el pedal del embrague para un correcto mantenimiento del sistema de transmisión?",
+      "image": "",
+      "options": [
+        "No pisarlo nunca mientras se cambia de marcha.",
+        "Pisar el pedal completamente hasta el fondo.",
+        "Pisar y soltar rápidamente varias veces.",
+        "Presionarlo parcialmente para ahorrar esfuerzo."
+      ],
+      "correct": 1
+    },
+    {
+      "id": "p18",
+      "type": "test",
+      "statement": "¿Cómo se debe usar el pedal de freno para un correcto funcionamiento del sistema de frenado?",
+      "image": "",
+      "options": [
+        "Presionarlo de manera suave y constante, evitando golpes bruscos.",
+        "Dar golpes rápidos y fuertes al frenar.",
+        "Mantenerlo presionado continuamente sin soltar.",
+        "Presionarlo solo parcialmente, sin llegar al fondo."
+      ],
+      "correct": 0
+    },
+    {
+      "id": "p19",
+      "type": "test",
+      "statement": "¿Cuáles de los siguientes sistemas pueden verse afectados por la carga excesiva del vehículo?",
+      "image": "",
+      "options": [
+        "Suspensión y neumáticos.",
+        "Frenos.",
+        "Transmisión.",
+        "Todas son correctas."
+      ],
+      "correct": 3
+    }
+  ]
+}

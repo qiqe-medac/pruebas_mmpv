@@ -1,0 +1,38 @@
+{
+  "exam": {
+    "title": "Examen de ejemplo · Sistemas informáticos",
+    "accessCode": "DAW2026"
+  },
+  "questions": [
+    {
+      "id": "p1",
+      "type": "test",
+      "statement": "¿Qué sistema operativo es una distribución de Linux?",
+      "image": "",
+      "options": ["Windows 11", "Debian", "macOS", "Android Studio"],
+      "correct": 1
+    },
+    {
+      "id": "p2",
+      "type": "written",
+      "statement": "Observa la imagen y explica brevemente para qué sirve un switch en una red local.",
+      "image": "https://placehold.co/900x420/eaf0f8/20304a?text=SWITCH",
+      "placeholder": "Escribe aquí tu respuesta..."
+    },
+    {
+      "id": "p3",
+      "type": "test",
+      "statement": "¿Qué comando permite mostrar la dirección IP en Linux?",
+      "image": "",
+      "options": ["ip addr", "mkdir", "chmod", "nano"],
+      "correct": 0
+    },
+    {
+      "id": "p4",
+      "type": "written",
+      "statement": "¿Qué diferencia principal hay entre un archivo y un directorio?",
+      "image": "",
+      "placeholder": "Escribe aquí tu respuesta..."
+    }
+  ]
+}

@@ -1,0 +1,287 @@
+[
+  {
+    "exam": "Examen de ejemplo · Sistemas informáticos",
+    "student": "qq",
+    "startedAt": "2026-12-09T00:38:01.340Z",
+    "finishedAt": "2026-12-09T00:40:34.402Z",
+    "totalQuestions": 4,
+    "correctTestAnswers": 1,
+    "testQuestionsCount": 2,
+    "answers": [
+      {
+        "questionId": "p1",
+        "questionNumber": 1,
+        "type": "test",
+        "invalidated": false,
+        "answer": 1
+      },
+      {
+        "questionId": "p2",
+        "questionNumber": 2,
+        "type": "written",
+        "invalidated": true,
+        "answer": null
+      },
+      {
+        "questionId": "p3",
+        "questionNumber": 3,
+        "type": "test",
+        "invalidated": false,
+        "answer": 1
+      },
+      {
+        "questionId": "p4",
+        "questionNumber": 4,
+        "type": "written",
+        "invalidated": false,
+        "answer": ""
+      }
+    ],
+    "savedAt": "2026-12-09T00:40:34.405Z"
+  },
+  {
+    "exam": "Examen de ejemplo · Sistemas informáticos",
+    "student": "ee",
+    "startedAt": "2026-12-09T00:50:31.234Z",
+    "finishedAt": "2026-12-09T00:50:53.777Z",
+    "totalQuestions": 4,
+    "correctTestAnswers": 0,
+    "testQuestionsCount": 2,
+    "answers": [
+      {
+        "questionId": "p1",
+        "questionNumber": 1,
+        "type": "test",
+        "invalidated": false,
+        "answer": 3
+      },
+      {
+        "questionId": "p2",
+        "questionNumber": 2,
+        "type": "written",
+        "invalidated": false,
+        "answer": ""
+      },
+      {
+        "questionId": "p3",
+        "questionNumber": 3,
+        "type": "test",
+        "invalidated": false,
+        "answer": 1
+      },
+      {
+        "questionId": "p4",
+        "questionNumber": 4,
+        "type": "written",
+        "invalidated": false,
+        "answer": ""
+      }
+    ],
+    "savedAt": "2026-12-09T00:50:53.782Z"
+  },
+  {
+    "exam": "Examen de ejemplo · Sistemas informáticos",
+    "student": "qq",
+    "startedAt": "2026-12-09T00:55:12.588Z",
+    "finishedAt": "2026-12-09T00:55:51.415Z",
+    "totalQuestions": 4,
+    "correctTestAnswers": 0,
+    "testQuestionsCount": 0,
+    "answers": [
+      {
+        "questionId": "p1",
+        "questionNumber": 1,
+        "type": "test",
+        "invalidated": true,
+        "answer": null
+      },
+      {
+        "questionId": "p2",
+        "questionNumber": 2,
+        "type": "written",
+        "invalidated": true,
+        "answer": null
+      },
+      {
+        "questionId": "p3",
+        "questionNumber": 3,
+        "type": "test",
+        "invalidated": true,
+        "answer": null
+      },
+      {
+        "questionId": "p4",
+        "questionNumber": 4,
+        "type": "written",
+        "invalidated": true,
+        "answer": null
+      }
+    ],
+    "savedAt": "2026-12-09T00:55:51.420Z"
+  },
+  {
+    "exam": "Examen de ejemplo · Sistemas informáticos",
+    "student": "pepe",
+    "startedAt": "2026-12-09T01:15:57.998Z",
+    "finishedAt": "2026-12-09T01:16:10.089Z",
+    "totalQuestions": 4,
+    "correctTestAnswers": 1,
+    "testQuestionsCount": 2,
+    "answers": [
+      {
+        "questionId": "p1",
+        "questionNumber": 1,
+        "type": "test",
+        "invalidated": false,
+        "answer": 0
+      },
+      {
+        "questionId": "p2",
+        "questionNumber": 2,
+        "type": "written",
+        "invalidated": false,
+        "answer": ""
+      },
+      {
+        "questionId": "p3",
+        "questionNumber": 3,
+        "type": "test",
+        "invalidated": false,
+        "answer": 0
+      },
+      {
+        "questionId": "p4",
+        "questionNumber": 4,
+        "type": "written",
+        "invalidated": false,
+        "answer": ""
+      }
+    ],
+    "savedAt": "2026-12-09T01:16:10.088Z"
+  },
+  {
+    "answeredCount": 2,
+    "finishedAt": "2026-12-09T01:36:23.5795718Z",
+    "deliveryId": "validation-001",
+    "startedAt": "2026-12-09T01:36:23.5751772Z",
+    "answers": [
+      {
+        "questionNumber": 1,
+        "type": "test",
+        "invalidated": false,
+        "questionId": "p1",
+        "answer": 1
+      },
+      {
+        "questionNumber": 2,
+        "type": "written",
+        "invalidated": false,
+        "questionId": "p2",
+        "answer": "respuesta prueba"
+      },
+      {
+        "questionNumber": 3,
+        "type": "test",
+        "invalidated": true,
+        "questionId": "p3",
+        "answer": null
+      }
+    ],
+    "invalidCount": 1,
+    "student": "Alumno Prueba",
+    "correctTestAnswers": 1,
+    "testQuestionsCount": 2,
+    "testScorePercent": 50,
+    "totalQuestions": 4,
+    "exam": "Examen de ejemplo � Sistemas inform�ticos",
+    "savedAt": "2026-12-09T01:36:23.588Z"
+  },
+  {
+    "deliveryId": "377a35ec-4341-4429-ac76-cc4d315ec4be",
+    "exam": "Examen de ejemplo · Sistemas informáticos",
+    "student": "pp",
+    "startedAt": "2026-12-09T01:38:10.267Z",
+    "finishedAt": "2026-12-09T01:38:21.092Z",
+    "totalQuestions": 4,
+    "answeredCount": 0,
+    "invalidCount": 1,
+    "correctTestAnswers": 0,
+    "testQuestionsCount": 1,
+    "testScorePercent": 0,
+    "answers": [
+      {
+        "questionId": "p1",
+        "questionNumber": 1,
+        "type": "test",
+        "invalidated": false,
+        "answer": null
+      },
+      {
+        "questionId": "p2",
+        "questionNumber": 2,
+        "type": "written",
+        "invalidated": false,
+        "answer": ""
+      },
+      {
+        "questionId": "p3",
+        "questionNumber": 3,
+        "type": "test",
+        "invalidated": true,
+        "answer": null
+      },
+      {
+        "questionId": "p4",
+        "questionNumber": 4,
+        "type": "written",
+        "invalidated": false,
+        "answer": ""
+      }
+    ],
+    "savedAt": "2026-12-09T01:38:21.093Z"
+  },
+  {
+    "deliveryId": "82524c51-86df-4a95-aa2f-e27a181b11ab",
+    "exam": "Examen de ejemplo · Sistemas informáticos",
+    "student": "qq",
+    "startedAt": "2026-12-09T02:36:23.212Z",
+    "finishedAt": "2026-12-09T02:36:41.556Z",
+    "totalQuestions": 4,
+    "answeredCount": 0,
+    "invalidCount": 0,
+    "correctTestAnswers": 0,
+    "testQuestionsCount": 2,
+    "testScorePercent": 0,
+    "answers": [
+      {
+        "questionId": "p1",
+        "questionNumber": 1,
+        "type": "test",
+        "invalidated": false,
+        "answer": null
+      },
+      {
+        "questionId": "p2",
+        "questionNumber": 2,
+        "type": "written",
+        "invalidated": false,
+        "answer": ""
+      },
+      {
+        "questionId": "p3",
+        "questionNumber": 3,
+        "type": "test",
+        "invalidated": false,
+        "answer": null
+      },
+      {
+        "questionId": "p4",
+        "questionNumber": 4,
+        "type": "written",
+        "invalidated": false,
+        "answer": ""
+      }
+    ],
+    "savedAt": "2026-12-09T02:36:41.560Z"
+  }
+]

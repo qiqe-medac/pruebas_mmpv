@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#172b4d">
+  <title>Examen de aula</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="answer-review.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark">Q</span><span>QTest <small>EXÁMENES</small></span></div>
+    <div class="topbar-note"><span class="live-dot"></span> Evaluación presencial</div>
+  </header>
+
+  <main class="shell">
+    <section id="loginScreen" class="login-layout">
+      <div class="intro">
+        <div class="eyebrow">PLATAFORMA DE EVALUACIÓN</div>
+        <h1>Es hora de<br><span>demostrar lo que sabes.</span></h1>
+        <p>Introduce tu nombre y el código facilitado por el profesor para acceder al examen.</p>
+        <div class="intro-foot"><span class="shield">✓</span> Lee cada pregunta con atención. Una vez avances, no podrás volver atrás.</div>
+      </div>
+      <form id="loginForm" class="panel login-card">
+        <div class="card-icon">↗</div>
+        <h2>Acceder al examen</h2>
+        <p class="muted">Completa los dos campos para comenzar.</p>
+        <label for="studentName">Nombre y apellidos</label>
+        <input id="studentName" name="studentName" autocomplete="name" placeholder="Escribe tu nombre" required maxlength="100">
+        <label for="accessCode">Código de acceso</label>
+        <input id="accessCode" name="accessCode" placeholder="Introduce el código" required maxlength="40">
+        <p id="loginError" class="error" role="alert"></p>
+        <button class="primary-btn" type="submit">Comenzar examen <span>→</span></button>
+        <div class="secure-note"><span>●</span> Acceso habilitado por el profesor</div>
+      </form>
+    </section>
+
+    <section id="examScreen" class="exam-screen hidden">
+      <div class="exam-heading">
+        <div><div class="eyebrow">EXAMEN EN CURSO</div><h1 id="examTitle">Examen</h1></div>
+        <div class="student-chip"><span class="avatar" id="studentInitial">A</span><span id="studentLabel">Alumno</span></div>
+      </div>
+      <div class="progress-panel">
+        <div class="progress-meta"><span id="questionCounter">Pregunta 1 de 4</span><strong id="progressPercent">25%</strong></div>
+        <div class="progress-track"><div id="progressBar" class="progress-fill"></div></div>
+      </div>
+      <article class="panel question-card">
+        <div class="question-meta"><span id="questionType" class="type-pill">TIPO TEST</span><span class="one-at-time">Una pregunta cada vez</span></div>
+        <h2 id="questionStatement"></h2>
+        <img id="questionImage" class="question-image hidden" alt="Imagen de la pregunta">
+        <div id="testOptions" class="options"></div>
+        <div id="writtenAnswer" class="written-answer hidden">
+          <label for="answerText">Tu respuesta</label>
+          <textarea id="answerText" rows="6" placeholder="Escribe aquí tu respuesta..."></textarea>
+        </div>
+        <div class="question-footer">
+          <span class="no-back">← No es posible volver a preguntas anteriores</span>
+          <button id="nextButton" class="primary-btn" type="button">Siguiente pregunta <span>→</span></button>
+        </div>
+      </article>
+      <p class="exam-reminder"><span>ⓘ</span> Si cambias de pestaña o ventana, la pregunta actual se anulará y el examen continuará automáticamente.</p>
+    </section>
+
+    <section id="finishScreen" class="panel finish-card hidden">
+      <div class="finish-icon">✓</div>
+      <div class="eyebrow">EXAMEN FINALIZADO</div>
+      <h1>Has terminado.</h1>
+      <p id="finishMessage" class="muted">Tus respuestas se han guardado.</p>
+      <div class="finish-stats">
+        <div><strong id="studentSummary">—</strong><span>Alumno</span></div>
+        <div><strong id="examSummary">—</strong><span>Examen</span></div>
+        <div><strong id="totalCount">0</strong><span>Total de preguntas</span></div>
+        <div><strong id="answeredCount">0</strong><span>Respondidas</span></div>
+        <div><strong id="invalidCount">0</strong><span>Anuladas</span></div>
+        <div><strong id="correctCount">0</strong><span>Respuestas test correctas</span></div>
+        <div><strong id="scoreValue">—</strong><span>Nota / puntuación</span></div>
+      </div>
+      <p class="save-status" id="saveStatus">Guardando resultados...</p>
+      <button id="retrySave" class="retry-save hidden" type="button">Volver a intentar el guardado</button>
+      <section class="answer-review" aria-labelledby="answerReviewTitle">
+        <h2 id="answerReviewTitle">Revisión de respuestas</h2>
+        <div id="answerReviewList"></div>
+      </section>
+    </section>
+  </main>
+
+  <div id="warningModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="warningTitle">
+    <div class="modal">
+      <div class="warning-icon">!</div>
+      <div class="eyebrow warning-eyebrow">AVISO DEL SISTEMA</div>
+      <h2 id="warningTitle">Pregunta anulada</h2>
+      <p>Has cambiado de ventana o pestaña durante la realización del examen.</p>
+      <div class="invalid-note">Esta pregunta queda <strong>ANULADA</strong> por intento de copia.</div>
+      <p class="modal-small">El examen continuará automáticamente con la siguiente pregunta.</p>
+      <button id="warningContinue" class="primary-btn" type="button">Continuar <span>→</span></button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

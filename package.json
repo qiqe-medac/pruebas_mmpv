@@ -1,0 +1,15 @@
+{
+  "name": "examen-aula",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Aplicación de exámenes secuenciales compatible con servidor local y Vercel",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@vercel/blob": "^2.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
